@@ -90,7 +90,7 @@ jobs:
       - name: Verify upload certificate fingerprint
         env:
           # SHA-256 of the upload certificate registered with Google Play.
-          EXPECTED: "36:49:0B:05:DB:63:AC:B8:E7:B8:46:F7:84:D2:1F:83:6B:E0:A9:74:5E:DF:A8:1D:BD:F0:51:9F:83:3D:F0:35"
+          EXPECTED: "2C:65:4C:5A:FB:D0:E9:DC:83:05:FA:A8:37:80:A7:C7:48:B7:E3:C7:F0:CE:3D:A6:5B:64:7D:00:F5:A1:22:29"
         run: |
           for artifact in \
             build/app/outputs/bundle/release/app-release.aab \
